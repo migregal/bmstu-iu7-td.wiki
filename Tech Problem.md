@@ -19,8 +19,19 @@
 
 ## Техническое описание
 
-<!-- TODO: Cредства реализации (язык ПО + бд) -->
+### Стек технологий
+
+* PostgreSQL
+* MongoDB
+* Node.js (Express)
+* Docker
+* Nginx
+* React
+
+### Sequence Diagram
+
+![Sequence Diagram](./sequence.svg)
 
 ## Условия эксплуатации
 
-<!-- (версия ОС, браузера и т.д. -->
+Браузер: Google Chrome (версия 99+)
