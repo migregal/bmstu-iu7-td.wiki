@@ -1,0 +1,6 @@
+# Участники команды
+
+| Сучкова Татьяна    | Миронов Григорий     | Дегтярев Александр  |
+| -------------| -------------| -------------|
+| ![taaanechka](img-taaanechka.jpg) | ![migregal](img-migregal.jpg) | ![maxhha](img-maxhha.jpg) |
+ |<div id="taaanechka"> <a href="https://github.com/taaanechka"><img src="https://img.shields.io/badge/taaanechka-black?style=for-the-badge&logo=github&logoColor=white" alt="taaanechka"/></a> <a href="https://t.me/taaanechka"><img src="https://img.shields.io/badge/taaanechka-blue?style=for-the-badge&logo=telegram&logoColor=white" alt="taaanechka"/></a> </div> | <div id="migregal"> <a href="https://github.com/migregal"><img src="https://img.shields.io/badge/migregal-black?style=for-the-badge&logo=github&logoColor=white" alt="migregal"/></a> <a href="https://t.me/migregal"><img src="https://img.shields.io/badge/migregal-blue?style=for-the-badge&logo=telegram&logoColor=white" alt="migregal"/></a> </div> |<div id="max_hha"> <a href="https://github.com/maxhha"><img src="https://img.shields.io/badge/maxhha-black?style=for-the-badge&logo=github&logoColor=white" alt="maxhha"/></a> <a href="https://t.me/max_hha"><img src="https://img.shields.io/badge/max_hha-blue?style=for-the-badge&logo=telegram&logoColor=white" alt="max_hha"/></a></div> |
