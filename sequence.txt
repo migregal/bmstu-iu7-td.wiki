@@ -1,0 +1,40 @@
+@startuml
+actor Client as cli
+participant Node as back
+participant Postgres as pg
+participant MongoDB as mg
+
+== Auth ==
+cli -> back: auth data
+back -> pg: client id/login
+pg -> back: auth data
+back <- back: validate\nauth
+back -> cli: ok
+
+== Adding a file ==
+cli -> back: .md file
+back -> mg: .md file
+mg -> back: file added
+back -> cli: ok
+
+== Obtaining file by ID ==
+
+cli -> back: file id (from QR)
+back -> mg: file id
+mg -> back: saved .md file
+back <- back: convert to\nvalid type
+back -> cli: file
+
+== Updating the file ==
+cli -> back: .md file ID\ncontent
+back -> mg: .md file
+mg -> back: file updated
+back -> cli: ok
+
+== Deleting the file ==
+cli -> back: .md file ID
+back -> mg: .md file ID
+mg -> back: file deleted
+back -> cli: ok
+
+@enduml
