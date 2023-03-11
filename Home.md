@@ -4,4 +4,8 @@ Welcome to the MarkUP2!
 
 [Регламенты кодирования](wiki/Coding-Regulations)
 
+[Оценка рисков](wiki/Risks-Estimate)
+
+---
+
 [Участники команды](wiki/Team-Members)
